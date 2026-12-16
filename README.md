@@ -1,6 +1,10 @@
 # Chris Decodes hub
 
-Public website: https://chrisdecodes-io.github.io/
+Main website: https://chrisdecodes.substack.com/
+
+Existing free-resource hub: https://chrisdecodes-io.github.io/
+
+Substack is the current primary website. Keep its direct publication URL in channel links and the main-website shortcuts; GitHub Pages retains the existing free resource and website layout.
 
 A focused home for Chris Decodes skills and free resources, alongside Instagram, Substack and GitHub. Each released resource has a practical detail page with its purpose, expected outcomes, requirements and usage steps.
 
@@ -38,7 +42,7 @@ Christopher confirmed on November 24, 2026 that no Instagram posts have been pub
 
 ## Channel links
 
-`data/site.json` → `channels` is the single source for channel links in every header, the Home tiles and About Chris. Destinations are [Instagram chrisdecodes](https://www.instagram.com/chrisdecodes/), the [Substack @chrisdecodes profile](https://substack.com/@chrisdecodes) and [GitHub chrisdecodes-io](https://github.com/chrisdecodes-io). Header links use matching blue-and-cream buttons labeled Instagram, Substack and GitHub. Do not display private/public status labels unless Christopher requests them. Both former social placeholders are linked.
+`data/site.json` → `channels` is the single source for channel links in every header, the Home tiles and About Chris. Destinations are [Instagram chrisdecodes](https://www.instagram.com/chrisdecodes/), the [main website on Substack](https://chrisdecodes.substack.com/) and [GitHub chrisdecodes-io](https://github.com/chrisdecodes-io). Header links use matching blue-and-cream buttons labeled Instagram, Substack and GitHub. Do not display private/public status labels unless Christopher requests them. Both former social placeholders are linked.
 
 ## Future additions
 

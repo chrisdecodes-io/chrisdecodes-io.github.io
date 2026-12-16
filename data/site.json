@@ -29,7 +29,7 @@
       "emptyDescription": "Published skills will include their purpose, supported app, expected outcomes and setup steps.",
       "useSteps": [
         "Open a skill and check its supported app, requirements and expected outcomes.",
-        "Follow that resource\u2019s setup steps to add the skill to the supported app. The method depends on the app and the skill.",
+        "Follow that resource’s setup steps to add the skill to the supported app. The method depends on the app and the skill.",
         "Use the skill for your task as its resource page describes, then review the result."
       ]
     },
@@ -41,6 +41,10 @@
     }
   },
   "shortcuts": [
+    {
+      "label": "Main website · Substack",
+      "url": "https://chrisdecodes.substack.com/"
+    },
     {
       "label": "Featured",
       "url": "/#featured"
@@ -65,9 +69,9 @@
     {
       "id": "substack",
       "label": "Substack",
-      "url": "https://substack.com/@chrisdecodes",
-      "description": "Longer explanations and updates from Chris Decodes.",
-      "action": "Visit Substack"
+      "url": "https://chrisdecodes.substack.com/",
+      "description": "The main Chris Decodes website, with longer explanations, practical guides and updates.",
+      "action": "Visit main website"
     },
     {
       "id": "github",
